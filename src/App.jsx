@@ -1,5 +1,5 @@
-import { Routes, Route, Link } from 'react-router-dom';
-import { Sparkles, FileText, LayoutTemplate, Github } from 'lucide-react';
+import { Sparkles, FileText, LayoutTemplate } from 'lucide-react';
+import { FaGithub } from 'react-icons/fa';
 import Home from './pages/Home';
 import Builder from './pages/Builder';
 import Portfolio from './pages/Portfolio';
@@ -23,7 +23,7 @@ function App() {
               Portfolio
             </Link>
             <a href="https://github.com" target="_blank" rel="noreferrer" className="text-gray-400 hover:text-gray-900 transition-colors">
-              <Github className="w-5 h-5" />
+              <FaGithub className="w-5 h-5" />
             </a>
           </nav>
         </div>

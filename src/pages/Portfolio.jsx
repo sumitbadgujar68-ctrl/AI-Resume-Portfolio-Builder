@@ -1,6 +1,7 @@
 import { useStore } from '../store/useStore';
 import { motion } from 'framer-motion';
-import { Github, Linkedin, Mail, ExternalLink, Code } from 'lucide-react';
+import { Mail, ExternalLink, Code } from 'lucide-react';
+import { FaGithub, FaLinkedin } from 'react-icons/fa';
 
 function Portfolio() {
   const { resumeData } = useStore();
@@ -36,8 +37,8 @@ function Portfolio() {
             initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.2 }}
             className="flex gap-4"
           >
-            {personalInfo.github && <a href={`https://${personalInfo.github}`} target="_blank" rel="noreferrer" className="p-3 bg-slate-800 hover:bg-slate-700 rounded-full transition-colors"><Github className="w-6 h-6" /></a>}
-            {personalInfo.linkedin && <a href={`https://${personalInfo.linkedin}`} target="_blank" rel="noreferrer" className="p-3 bg-slate-800 hover:bg-slate-700 rounded-full transition-colors"><Linkedin className="w-6 h-6" /></a>}
+            {personalInfo.github && <a href={`https://${personalInfo.github}`} target="_blank" rel="noreferrer" className="p-3 bg-slate-800 hover:bg-slate-700 rounded-full transition-colors"><FaGithub className="w-6 h-6" /></a>}
+            {personalInfo.linkedin && <a href={`https://${personalInfo.linkedin}`} target="_blank" rel="noreferrer" className="p-3 bg-slate-800 hover:bg-slate-700 rounded-full transition-colors"><FaLinkedin className="w-6 h-6" /></a>}
             {personalInfo.email && <a href={`mailto:${personalInfo.email}`} className="p-3 bg-slate-800 hover:bg-slate-700 rounded-full transition-colors"><Mail className="w-6 h-6" /></a>}
           </motion.div>
         </div>
